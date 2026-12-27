@@ -1,8 +1,8 @@
 # Rabbit Hole
 
-**The mind map you build as you read.**
+**Indulge your curiosity as you read! Track people, places, and ideas, and how they connect with each other.**
 
-Some books have a huge cast. Rabbit Hole helps you keep track of it. When you meet a name you want to remember, add it to your map. Claude looks it up, writes a short summary, links to Wikipedia, and connects it to the names already there.
+Ever get engrossed in a non-fiction book with a sprawling cast, or find yourself curious about side characters and events? That's why I made Rabbit Hole, to help you keep track of everything. When you meet a name you want to remember, add it to your map. Claude looks it up, writes a short summary, links to Wikipedia, and draws any connections to  names already on the map.
 
 ![A Rabbit Hole map of Black Against Empire, with the COINTELPRO card open](screenshot.png)
 
@@ -10,17 +10,17 @@ Some books have a huge cast. Rabbit Hole helps you keep track of it. When you me
 
 ## Start your own
 
-You need a [Claude](https://claude.ai) account. You don't need to know how to code.
+You need a [Claude](https://claude.ai) account.
 
 1. **Download the template.** Open [`rabbit-hole.html`](rabbit-hole.html) on this page, then click the download button near the top right of the file. (If you don't see one, right-click **Raw** and save the link.)
 2. **Give it to Claude.** Start a new chat, attach the file, and send: *Follow the instructions in this file to start my map.*
 3. **Answer three questions:** your book, what you want to track, and how long summaries should be.
 
-Claude gives you a blank map. Then start reading.
+Claude gives you a blank map. Now you can start reading.
 
 ## Building your map
 
-**On the map:** Tap **+ Add** and type a name. The first time, it asks permission to use your Claude account. To take a name off, open its card and choose **Remove from map**.
+**On the map:** Tap **+ Add** and type a name. The first time, it will ask permission to use your Claude account. To delete a name, open its card and choose **Remove from map**.
 
 **In the chat:** Send Claude a name, or ask for any change you like.
 
