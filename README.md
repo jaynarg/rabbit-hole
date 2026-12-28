@@ -22,7 +22,9 @@ Claude gives you a blank map. Now you can start reading.
 
 **On the map:** Tap **+ Add** and type a name. The first time, it will ask permission to use your Claude account. To delete a name, open its card and choose **Remove from map**.
 
-**In the chat:** Send Claude a name, or ask for any change you like.
+![Demo for a Rabbit Hole mind map for the book Bad Blood by John Carreyrou](rabbit-hole-demo.gif)
+
+**Or, in the chat:** Send Claude a name, or ask for any change you like.
 
 | You type | What happens |
 | --- | --- |
